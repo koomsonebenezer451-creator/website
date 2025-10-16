@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ebens Pizza Sign Up</title>
+  <style>
+    body {
+      font-family: Arial, Cinzel Decorative;
+      text-align: center;
+      padding: 30px;
+      background-color: #fff;
+    }
+
+    /* 🍕 Logo image */
+    img.pizza {
+      width: 300px;          /* adjust size as you like */
+      height: auto;
+      display: block;
+      margin: 0 auto -50px;
+      margin-top: 0 auto -50px; /* centers and pulls image closer to heading */
+    }
+
+    h1 {
+      font-family: 'Georgia', serif;
+      font-size: 36px;
+      margin: 0;            /* removes space above/below title */
+    }
+
+    h2 {
+      font-size: 24px;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+
+    p {
+      margin: 0 0 7px;
+      color: #777;
+    }
+
+    input[type="email"],
+    input[type="password"] {
+      width: 90%;
+      max-width: 270px;
+      padding: 15px;
+      margin: 5px 0;
+      border-radius: 30px;
+      border: none;
+      background-color: #ddd;
+      font-size: 16px;
+    }
+
+    .forgot {
+      text-align: left;
+      margin: 3px auto;
+      max-width: 300px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .button {
+      display: inline-block;
+      background-color: #ff7f3f;
+      color: white;
+      padding: 20px;
+      margin-top: 3px;
+      font-size: 18px;
+      border: none;
+      cursor: pointer;
+      width: 100%;
+      max-width: 300px;
+    }
+
+    .button:hover {
+      background-color: #ff6b1a;
+    }
+
+    /* 📱 Responsive tweak for mobile */
+    @media (max-width: 480px) {
+      img.pizza {
+        width: 60px;
+      }
+      h1 {
+        font-size: 28px;
+      }
+      h2 {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <img src="images/pizza.png" class="pizza" alt="website logo">
+  <h1>EBENS PIZZA</h1>
+  <h2>Sign Up</h2>
+  <p>Sign into your account via email</p>
+
+  <form>
+    <input type="email" placeholder="Email Address" required>
+    <br>
+    <input type="password" placeholder="Password" required>
+    <br>
+    <div class="forgot">Forgot password</div>
+    <button class="button" type="submit">Sign Up</button>
+  </form>
+
+</body>
+</html>
